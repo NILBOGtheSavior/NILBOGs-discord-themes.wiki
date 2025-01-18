@@ -5,7 +5,7 @@ Thank you for checking out my Vencord themes! If you have any suggestions, issue
 ### Connect With Me
 - GitHub: [NILBOGtheSavior](https://github.com/NILBOGtheSavior)
 - Discord: [nilbogthesavior]()
-- Email: [nasserabumariam@gmail.com]
+- Email: [nasserabumariam@gmail.com]()
 
 ---
 
