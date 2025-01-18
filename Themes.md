@@ -5,7 +5,7 @@ A clean and clear discord theme
 ### Properties
 `Transparent`
 
-![NILBOG's Acrylic](img/nilbogs-acrylic.png)
+![NILBOG's Acrylic](https://github.com/NILBOGtheSavior/NILBOGs-discord-themes/blob/main/img/nilbogs-acrylic.png)
 
 ## One Piece
 A breezy One Piece theme.
